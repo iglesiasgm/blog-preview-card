@@ -1,0 +1,99 @@
+html,
+body {
+  background-color: hsl(47, 88%, 63%);
+}
+
+.container {
+  background-color: hsl(47, 88%, 63%);
+  height: 97vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.attribution {
+  margin-top: 60px;
+  font-size: 12px;
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+}
+
+.card-box {
+  height: 600px;
+  width: 450px;
+  border: 2px solid black;
+  border-radius: 20px;
+  box-shadow: 9px 9px;
+  background-color: hsl(0, 0%, 100%);
+  font-family: "Figtree", sans-serif;
+}
+
+.card-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.img {
+  border-radius: 10px;
+  width: 400px;
+}
+
+.card-content {
+  margin-left: 30px;
+}
+
+.state {
+  font-weight: 800;
+  border-radius: 4px;
+  padding: 7px;
+  background-color: hsl(47, 88%, 63%);
+  width: 80px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-top: 30px;
+}
+
+.date {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.long-text {
+  color: hsl(0, 0%, 42%);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.card-user {
+  margin-top: 20px;
+  margin-left: 25px;
+  margin-bottom: 25px;
+  display: flex;
+  gap: 15px;
+  justify-content: start;
+  align-items: center;
+}
+
+.icon-user {
+  height: 40px;
+}
+
+.username {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.card-title {
+  font-weight: 800;
+  font-size: 27px;
+  transition: 0.2s;
+}
+
+.card-title:hover {
+  color: hsl(47, 88%, 63%);
+  cursor: pointer;
+}
